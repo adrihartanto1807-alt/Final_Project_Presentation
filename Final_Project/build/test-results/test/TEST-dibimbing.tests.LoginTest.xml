@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dibimbing.tests.LoginTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-07T16:15:05.569Z" hostname="HYPE-R" time="3.32">
+  <properties/>
+  <testcase name="testSuccessfulLogin" classname="dibimbing.tests.LoginTest" time="3.32"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Nov 07, 2025 11:15:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 140; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+</testsuite>
